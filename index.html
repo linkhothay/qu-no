@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cart-container">
+    <h2>Giỏ hàng của bạn</h2>
+    
+    <div class="cart-items">
+        <div class="cart-item">
+            <div class="item-info">
+                <h4>Áo thun nam</h4>
+                <p>Màu: Đen | Size: L</p>
+            </div>
+            <div class="item-price" data-price="150000">150.000đ</div>
+            <div class="item-quantity">
+                <input type="number" class="qty-input" value="1" min="1">
+            </div>
+            <div class="item-action">
+                <button class="remove-btn">Xóa</button>
+            </div>
+        </div>
+
+        <div class="cart-item">
+            <div class="item-info">
+                <h4>Quần Jean nữ</h4>
+                <p>Màu: Xanh | Size: M</p>
+            </div>
+            <div class="item-price" data-price="300000">300.000đ</div>
+            <div class="item-quantity">
+                <input type="number" class="qty-input" value="2" min="1">
+            </div>
+            <div class="item-action">
+                <button class="remove-btn">Xóa</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-summary">
+        <h3>Tổng thanh toán: <span id="total-price">0đ</span></h3>
+        <button id="checkout-btn">Tiến hành thanh toán</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
